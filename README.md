@@ -17,15 +17,6 @@
 - Optimize slow SQL queries
 - Automate workflows with Airflow and dbt
 
-## 📂 Featured Projects
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| [PyMASL](https://github.com/MarcusStill/PyMASL) | Visitor tracking and service management for a kids' entertainment center (full-cycle development) | Python, SQL |
-| [dbt_practice](https://github.com/MarcusStill/dbt_practice) | Homework assignments for dbt course | dbt, SQL |
-| [ClickHouseCource](https://github.com/MarcusStill/ClickHouseCource) | ClickHouse learning and query optimization | ClickHouse, SQL |
-| [spark_practice](https://github.com/MarcusStill/spark_practice) | Homework assignments for Spark course | PySpark, Jupyter |
-
 ## 📫 Contact
 
 [Telegram](https://t.me/marcusstill)
